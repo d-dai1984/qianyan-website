@@ -158,6 +158,10 @@
 .cobalt-edition #app footer{background-color:var(--c-ink-0);color:var(--fg);border-top:1px solid var(--hair)}
 .cobalt-edition #app .footer-right a{color:var(--fg-2)}
 .cobalt-edition #app .footer-bottom{color:var(--fg-2);border-color:var(--hair);font-size:12px}
+.cobalt-edition #app .footer-registration{display:grid;gap:6px;justify-items:start}
+.cobalt-edition #app .footer-registration a:hover{text-decoration:underline;text-underline-offset:3px}
+.cobalt-edition #app .footer-mps{display:inline-flex;align-items:center;gap:6px}
+.cobalt-edition #app .footer-mps img{width:14px;height:16px;flex:0 0 auto;display:block}
 .cobalt-edition #app .hero-top{border-color:var(--hair)}
 .cobalt-edition #app .system-heading span,.cobalt-edition #app .system-node span{font-size:11px;letter-spacing:1.2px}
 .cobalt-edition #app .system-heading{color:var(--fg-2)}
