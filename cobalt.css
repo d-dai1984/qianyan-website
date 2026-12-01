@@ -158,7 +158,7 @@
 .cobalt-edition #app footer{background-color:var(--c-ink-0);color:var(--fg);border-top:1px solid var(--hair)}
 .cobalt-edition #app .footer-right a{color:var(--fg-2)}
 .cobalt-edition #app .footer-bottom{color:var(--fg-2);border-color:var(--hair);font-size:12px}
-.cobalt-edition #app .footer-registration{display:grid;gap:6px;justify-items:start}
+.cobalt-edition #app .footer-registration{display:grid;gap:6px;justify-items:end;text-align:right}
 .cobalt-edition #app .footer-registration a:hover{text-decoration:underline;text-underline-offset:3px}
 .cobalt-edition #app .footer-mps{display:inline-flex;align-items:center;gap:6px}
 .cobalt-edition #app .footer-mps img{width:14px;height:16px;flex:0 0 auto;display:block}
@@ -300,4 +300,5 @@
 @media(max-width:640px){
   .cobalt-edition{--nav-h:72px}
   .cobalt-edition .hero{min-height:0;padding-top:calc(var(--nav-h) + 24px)}
+  .cobalt-edition #app .footer-registration{justify-items:start;text-align:left}
 }
