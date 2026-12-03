@@ -75,8 +75,9 @@
 /* Nav (dark by default; Task 5 adds the light state). */
 .cobalt-edition #app .nav{background-color:rgb(4 6 12 / .88);border-bottom:1px solid var(--hair);backdrop-filter:blur(16px)}
 .cobalt-edition #app .nav::after{background:var(--accent);height:1px}
-.cobalt-edition #app .brand-mark{background-color:var(--c-ink-0)}
-.cobalt-edition #app .brand-sub{color:var(--fg-2);font-size:11px;letter-spacing:2.2px}
+.cobalt-edition #app .brand-logo{display:block;height:36px;width:auto;transition:filter .2s ease}
+.cobalt-edition #app .tone-dark .brand-logo{filter:brightness(0) invert(1)}
+.cobalt-edition #app footer .brand-logo{height:40px}
 .cobalt-edition #app .nav-links a{color:var(--fg-2)}
 .cobalt-edition #app .nav-links a:hover{color:var(--fg)}
 .cobalt-edition #app .nav-links a::after{background:var(--accent)}
@@ -167,7 +168,6 @@
 .cobalt-edition #app .system-heading{color:var(--fg-2)}
 .cobalt-edition #app .nav{transition:background-color .2s ease,border-color .2s ease,color .2s ease}
 .cobalt-edition #app .nav.is-light{background-color:rgb(238 241 248 / .86)}
-.cobalt-edition #app .nav.is-light .brand-mark{background-color:var(--c-ink-0)}
 
 /* Isometric drawings on paper floors. */
 .iso .wire{fill:none;stroke:var(--c-cobalt);stroke-width:1.6px}
@@ -300,5 +300,7 @@
 @media(max-width:640px){
   .cobalt-edition{--nav-h:72px}
   .cobalt-edition .hero{min-height:0;padding-top:calc(var(--nav-h) + 24px)}
+  .cobalt-edition #app .brand-logo{height:30px}
+  .cobalt-edition #app footer .brand-logo{height:34px}
   .cobalt-edition #app .footer-registration{justify-items:start;text-align:left}
 }
